@@ -8,7 +8,7 @@ fs.writeFile("message.txt", "Hello Node", (err) => {
 
 // Step2: Comment the write code. Run the read code.
 // Step3: Add lines in message.txt
-fs.readFile("./message.txt", "utf8", (err, data) => {
+fs.readFile("message.txt", "utf8", (err, data) => {
   if (err) throw err;
   console.log(data);
 });
